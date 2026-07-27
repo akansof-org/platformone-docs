@@ -25,19 +25,25 @@ Draft documentation foundation for Stage 1 of the implementation roadmap.
 Install dependencies:
 
 ```sh
-python3 -m pip install -r requirements.txt
+python3 -m pip install --user -r requirements.txt
 ```
 
 Serve the site locally:
 
 ```sh
-mkdocs serve
+python3 -m mkdocs serve
 ```
 
 Build the site:
 
 ```sh
-mkdocs build --strict
+python3 -m mkdocs build --strict
+```
+
+If your shell reports `mkdocs: command not found`, add the user scripts directory to your `PATH`:
+
+```sh
+export PATH="$(python3 -m site --user-base)/bin:$PATH"
 ```
 
 ## Validation
@@ -55,4 +61,3 @@ Do not publish secrets, real account IDs, private credentials, personal data, or
 ## Documentation
 
 Start at `docs/index.md`.
-
