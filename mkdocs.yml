@@ -1,0 +1,107 @@
+site_name: Akansof PlatformOne
+site_description: Documentation for the Akansof PlatformOne internal developer platform.
+repo_name: akansof-org/platformone-docs
+repo_url: https://github.com/akansof-org/platformone-docs
+edit_uri: edit/main/docs/
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - content.action.edit
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Start Here:
+      - Overview: start-here/overview.md
+      - Five-Minute Tour: start-here/five-minute-tour.md
+      - Technical Tour: start-here/technical-tour.md
+      - Current Status: roadmap/current-status.md
+  - PlatformOne:
+      - Platform Overview: platform/overview.md
+      - Architecture: architecture/overview.md
+      - Organisation: organisation/overview.md
+      - Golden Paths: platform/golden-paths.md
+      - Developer Experience: platform/developer-experience.md
+  - Planning:
+      - Project Charter: planning/project-charter.md
+      - Scope: planning/scope.md
+      - Success Criteria: planning/success-criteria.md
+      - Non-Goals: planning/non-goals.md
+      - Glossary: planning/glossary.md
+  - Products:
+      - Product Portfolio: products/index.md
+      - ShopEase: products/shopease.md
+      - FinVault: products/finvault.md
+      - MasterMeds: products/mastermeds.md
+      - CareBridge: products/carebridge.md
+      - TransRoute: products/transroute.md
+      - GridSense: products/gridsense.md
+  - Engineering:
+      - Terraform: engineering/terraform.md
+      - Kubernetes: engineering/kubernetes.md
+      - GitOps: engineering/gitops.md
+      - CI/CD: engineering/ci-cd.md
+      - Observability: engineering/observability.md
+      - Security: engineering/security.md
+      - Cost: engineering/cost.md
+  - Reliability:
+      - SRE Model: reliability/sre-model.md
+      - SLOs: reliability/slo.md
+      - Incidents: reliability/incidents.md
+      - Postmortems: reliability/postmortems.md
+      - Disaster Recovery: reliability/disaster-recovery.md
+      - Performance: reliability/performance.md
+  - Standards:
+      - Documentation Standard: standards/documentation.md
+      - Public Information Standard: standards/public-information.md
+      - Repository Standard: standards/repositories.md
+      - Naming Standard: standards/naming.md
+      - Templates:
+          - Template Index: doc-templates/index.md
+          - README Template: doc-templates/readme-template.md
+          - Product Overview Template: doc-templates/product-overview-template.md
+          - Architecture Template: doc-templates/architecture-template.md
+          - Standard Template: doc-templates/standard-template.md
+          - Guide Template: doc-templates/guide-template.md
+          - Runbook Template: doc-templates/runbook-template.md
+          - SLO Template: doc-templates/slo-template.md
+          - Incident Template: doc-templates/incident-template.md
+          - Postmortem Template: doc-templates/postmortem-template.md
+          - DR Plan Template: doc-templates/dr-plan-template.md
+          - Threat Model Template: doc-templates/threat-model-template.md
+          - Cost Model Template: doc-templates/cost-model-template.md
+          - Demo Template: doc-templates/demo-template.md
+          - Evidence Template: doc-templates/evidence-template.md
+          - Case Study Template: doc-templates/case-study-template.md
+  - Decisions:
+      - ADR Index: decisions/index.md
+      - ADR Template: decisions/adr/0000-template.md
+  - Demos: demos/index.md
+  - Evidence: evidence/index.md
+  - Roadmap:
+      - Roadmap Overview: roadmap/overview.md
+      - Current Status: roadmap/current-status.md
+      - Repository Index: roadmap/repositories.md
+      - Backlog: roadmap/backlog.md
+  - Reference:
+      - Glossary: reference/glossary.md
+      - Commands: reference/commands.md
+      - Source Projects: reference/source-projects.md
+  - Contributing: contributing.md
