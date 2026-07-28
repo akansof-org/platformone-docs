@@ -30,6 +30,15 @@ Akansof
 
 Additional teams will be added as products become active.
 
+## Foundation Artefacts
+
+- [GitHub Team Map](../governance/team-map.md)
+- [Repository Catalogue](../governance/repository-catalogue.md)
+- [Access Matrix](../governance/access-matrix.md)
+- [CODEOWNERS Examples](../governance/codeowners.md)
+- [Branch and Pull Request Standard](../governance/branch-and-pr-standard.md)
+- [Reusable Workflow Strategy](../governance/reusable-workflow-strategy.md)
+
 ## Naming Note
 
 The canonical organisation name is `Akansof`, and the intended GitHub organisation is `akansof-org`.
