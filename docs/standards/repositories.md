@@ -23,3 +23,12 @@ Every active repository should have:
 
 Repositories should follow ownership and lifecycle boundaries. Do not create empty repositories for inactive products.
 
+## Foundation Repository Set
+
+The initial PlatformOne repository set is defined in the [Repository Catalogue](../governance/repository-catalogue.md).
+
+## Visibility
+
+Public repositories are appropriate for documentation, standards, examples, and reusable non-sensitive modules.
+
+Private repositories are required for environment-specific configuration, deployment internals, security evidence, and secrets-adjacent operational material.

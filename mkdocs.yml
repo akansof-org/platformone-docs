@@ -40,6 +40,13 @@ nav:
           - Organisation: organisation/overview.md
           - Golden Paths: platform/golden-paths.md
           - Developer Experience: platform/developer-experience.md
+    - Governance:
+          - GitHub Team Map: governance/team-map.md
+          - Repository Catalogue: governance/repository-catalogue.md
+          - Access Matrix: governance/access-matrix.md
+          - CODEOWNERS Examples: governance/codeowners.md
+          - Branch and PR Standard: governance/branch-and-pr-standard.md
+          - Reusable Workflow Strategy: governance/reusable-workflow-strategy.md
     - Planning:
           - Project Charter: planning/project-charter.md
           - Scope: planning/scope.md

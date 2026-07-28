@@ -1,0 +1,7 @@
+* @akansof-org/platformone
+
+/docs/engineering/security.md @akansof-org/security
+/docs/engineering/observability.md @akansof-org/sre
+/docs/reliability/ @akansof-org/sre
+/docs/governance/ @akansof-org/platformone
+/.github/ @akansof-org/platformone
