@@ -8,5 +8,6 @@ last_reviewed: 2026-07-27
 
 # Kubernetes
 
-Kubernetes documentation will begin with the laptop k3d platform.
+Kubernetes documentation begins with the laptop k3d platform.
 
+- [Local cluster lifecycle](local-cluster-lifecycle.md)

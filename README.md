@@ -24,6 +24,8 @@ Draft documentation foundation for Stage 1 of the implementation roadmap.
 
 Install dependencies:
 
+\
+
 ```sh
 python3 -m pip install --user -r requirements.txt
 ```
